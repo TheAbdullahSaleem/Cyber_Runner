@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 Globals="*uid://dfdutvqtfysad"
+Transition="*uid://bqb5w3f7bbcn7"
 
 [display]
 

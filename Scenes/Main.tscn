@@ -67,7 +67,7 @@ shadow_normal_bias = 1.656
 shadow_blur = 1.709
 
 [node name="Player" parent="." unique_id=1728798874 instance=ExtResource("1_r150o")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0.0024642944, 1.7605493, -6.3034344)
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0.0024642944, 1.7605493, -0.30343437)
 
 [node name="Score" parent="." unique_id=1095941771 instance=ExtResource("2_idj7w")]
 

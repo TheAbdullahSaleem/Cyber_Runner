@@ -18,5 +18,4 @@ func _on_texture_button_pressed() -> void:
 func _on_texture_button_2_pressed() -> void:
 	Globals.Dead = false
 	Globals.button_sound = true
-	get_tree().paused = false
-	get_tree().change_scene_to_file("res://Scenes/menu.tscn")
+	Transition.go_to("res://Scenes/menu.tscn")

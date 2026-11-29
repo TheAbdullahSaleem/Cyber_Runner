@@ -1,6 +1,7 @@
 extends Node
 
 const GAME_PATH = "res://Scenes/Main.tscn"
+const LOADING_PATH = "res://Scenes/loading_screen.tscn"
 
 @onready var label: Label = $Control/TextureRect/Label
 @onready var label_2: Label = $Control/TextureRect/Label2
@@ -17,5 +18,5 @@ func _ready() -> void:
 		
 func _on_texture_button_pressed() -> void:
 	Globals.button_sound = true
-	Globals.menu = false
-	get_tree().change_scene_to_file(GAME_PATH)
+	Globals.next_scene = GAME_PATH
+	Transition.go_to(LOADING_PATH)

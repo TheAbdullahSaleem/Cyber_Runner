@@ -21,6 +21,7 @@ var jumping_sound : bool = false
 var running_sound : bool = false
 var dead_sound : bool = false
 var on_floor : bool = true
+var next_scene : String = "res://Scenes/menu.tscn"
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -42,8 +43,7 @@ func restart1():
 	menu = false
 	restart = false
 	pause = false
-	get_tree().paused = false
-	get_tree().reload_current_scene()
+	Transition.go_to(get_tree().current_scene.scene_file_path)
 func pause1():
 	if pause:
 		get_tree().paused = true

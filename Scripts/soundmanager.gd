@@ -14,7 +14,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	var in_game = not Globals.menu and not Globals.restart and not Globals.pause and not Globals.Dead
+	var in_game = not Globals.restart and not Globals.pause and not Globals.Dead
 	if in_game:
 		if Globals.on_floor:
 			if not running.playing:
