@@ -32,6 +32,7 @@ func _ready() -> void:
 		dead_screen.process_mode = Node.PROCESS_MODE_ALWAYS
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	clean_up()
 	timer.wait_time -= 0.0001
 	timer_2.wait_time -= 0.0001
 	timer_3.wait_time -= 0.0001
@@ -47,20 +48,24 @@ func spawning_crystal() -> void :
 	for i in 9:
 		var crystal_instance = crystal.instantiate()
 		add_child(crystal_instance)
+		crystal_instance.add_to_group("spawned")
 		crystal_instance.global_position = Vector3(lane,1.1,player.global_position.z+20+(i*1.25))
 func spawning_speedpowerup() -> void :
 	var speed_powerup_instance = speed_powerup.instantiate()
 	add_child(speed_powerup_instance)
+	speed_powerup_instance.add_to_group("spawned")
 	var lane = (randi_range(0,3) - 1.5) * 2
 	speed_powerup_instance.global_position = Vector3(lane,1.1,player.global_position.z+20)
 func spawning_jumppowerup() -> void :
 	var jump_powerup_instance = jump_powerup.instantiate()
 	add_child(jump_powerup_instance)
+	jump_powerup_instance.add_to_group("spawned")
 	var lane = (randi_range(0,3) - 1.5) * 2
 	jump_powerup_instance.global_position = Vector3(lane,1.1,player.global_position.z+20)
 func spawning_killers() -> void :
 	var killer_instance = killer1.instantiate()
 	add_child(killer_instance)
+	killer_instance.add_to_group("spawned")
 	var lane = (randi_range(0,3) - 1.5) * 2
 	killer_instance.global_position = Vector3(lane,0,player.global_position.z+20)
 func spawning_platform():
@@ -68,7 +73,12 @@ func spawning_platform():
 		last_platform +=23
 		var platform_instance = platform.instantiate()
 		add_child(platform_instance)
+		platform_instance.add_to_group("spawned")
 		platform_instance.global_position = Vector3(0,0,last_platform)
+func clean_up() -> void:
+	for node in get_tree().get_nodes_in_group("spawned"):
+		if node.global_position.z < player.global_position.z - 40:
+			node.queue_free()
 func dead():
 	dead_screen.show()
 	get_tree().paused = true
