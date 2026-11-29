@@ -7,6 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://pwvwve6x4rpb" path="res://sounds/powerup.mp3" id="4_8nild"]
 [ext_resource type="AudioStream" uid="uid://lhj6fq64niit" path="res://sounds/jumping.mp3" id="5_4fu8g"]
 [ext_resource type="AudioStream" uid="uid://cjkon4xiduurw" path="res://sounds/runing.mp3" id="6_7bin8"]
+[ext_resource type="AudioStream" uid="uid://ceo61a88uo21e" path="res://sounds/dead.mp3" id="8_qk7b1"]
 
 [node name="Soundmanager" type="Node" unique_id=1073945625]
 script = ExtResource("1_yso5k")
@@ -35,3 +36,6 @@ max_polyphony = 2
 [node name="running" type="AudioStreamPlayer" parent="." unique_id=1174844008]
 stream = ExtResource("6_7bin8")
 parameters/looping = true
+
+[node name="dead" type="AudioStreamPlayer" parent="." unique_id=1615914601]
+stream = ExtResource("8_qk7b1")

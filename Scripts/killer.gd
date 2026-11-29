@@ -14,5 +14,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
+		if not Globals.Dead:
+			Globals.dead_sound = true
 		Globals.Dead = true
-		

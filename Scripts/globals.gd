@@ -19,6 +19,7 @@ var idle_sound : bool = false
 var powerup_sound : bool = false
 var jumping_sound : bool = false
 var running_sound : bool = false
+var dead_sound : bool = false
 var on_floor : bool = true
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
