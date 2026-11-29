@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dip8j00yokw43" path="res://Scripts/jump_powerup.gd" id="1_r34pa"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kf11u"]
-size = Vector3(1.4244804, 2.052719, 1.4427948)
+size = Vector3(1.0136719, 2.0197754, 1.2431641)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jw32o"]
 transparency = 1

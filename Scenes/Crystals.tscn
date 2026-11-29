@@ -45,7 +45,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_vhedc")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y1q5r"]
-size = Vector3(0.36871338, 1.0639648, 0.7213135)
+size = Vector3(0.72558594, 1.4294434, 0.8342285)
 
 [node name="Crystals" type="Area3D" unique_id=31438084]
 script = ExtResource("1_m0csg")
@@ -58,7 +58,7 @@ material_override = SubResource("StandardMaterial3D_y1q5r")
 mesh = SubResource("ArrayMesh_6bek6")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=81613282]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00064086914, 0.031982422, -0.009460449)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00064086914, 0.09295654, -0.009460449)
 shape = SubResource("BoxShape3D_y1q5r")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
