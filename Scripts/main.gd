@@ -25,6 +25,9 @@ func _ready() -> void:
 	dead_screen.hide()
 	timer_4.timeout.connect(spawning_killers)
 	
+	if Globals.menu:
+		get_tree().paused = true
+	
 	if dead_screen:
 		dead_screen.process_mode = Node.PROCESS_MODE_ALWAYS
 # Called every frame. 'delta' is the elapsed time since the previous frame.

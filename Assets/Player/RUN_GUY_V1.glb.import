@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://chi4t4q82sb7n"
-path="res://.godot/imported/RUN_GUY_V1.glb-69ad5df2b45e36cc6a6727d2a2f4e764.scn"
+path="res://.godot/imported/RUN_GUY_V1.glb-0ea88f8b224949157a384ccbba9f8b67.scn"
 
 [deps]
 
-source_file="res://Assets/RUN_GUY_V1.glb"
-dest_files=["res://.godot/imported/RUN_GUY_V1.glb-69ad5df2b45e36cc6a6727d2a2f4e764.scn"]
+source_file="res://Assets/Player/RUN_GUY_V1.glb"
+dest_files=["res://.godot/imported/RUN_GUY_V1.glb-0ea88f8b224949157a384ccbba9f8b67.scn"]
 
 [params]
 
@@ -43,7 +43,7 @@ _subresources={
 "animations": {
 "falling": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Assets/Player/Animations/falling.res",
+"save_to_file/fallback_path": "res://Assets/Animations/falling.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://b5v7gfru1cqt6",
 "settings/loop_mode": 0,
@@ -2099,7 +2099,7 @@ _subresources={
 },
 "idle": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Assets/Player/Animations/idle.res",
+"save_to_file/fallback_path": "res://Assets/Animations/idle.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://dg24slp3t6w6b",
 "settings/loop_mode": 0,
@@ -4155,7 +4155,7 @@ _subresources={
 },
 "idle_jump": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Assets/Player/Animations/idle_jump.res",
+"save_to_file/fallback_path": "res://Assets/Animations/idle_jump.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://ct7vo0o76v0v8",
 "settings/loop_mode": 0,
@@ -6211,7 +6211,7 @@ _subresources={
 },
 "runing": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Assets/Player/Animations/runing.res",
+"save_to_file/fallback_path": "res://Assets/Animations/runing.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://upwb7qa7y344",
 "settings/loop_mode": 0,
@@ -8267,7 +8267,7 @@ _subresources={
 },
 "runing_jump": {
 "save_to_file/enabled": true,
-"save_to_file/fallback_path": "res://Assets/Player/Animations/runing_jump.res",
+"save_to_file/fallback_path": "res://Assets/Animations/runing_jump.res",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "uid://dwbc3h7qg4b6b",
 "settings/loop_mode": 0,

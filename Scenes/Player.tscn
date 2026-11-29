@@ -1,11 +1,11 @@
 [gd_scene format=4 uid="uid://be8qbmt0fe144"]
 
 [ext_resource type="Script" uid="uid://u2vqh51cevnw" path="res://Scripts/Player.gd" id="1_nn08x"]
-[ext_resource type="Animation" uid="uid://b5v7gfru1cqt6" path="res://Assets/Player/Animations/falling.res" id="2_52ee3"]
-[ext_resource type="Animation" uid="uid://dg24slp3t6w6b" path="res://Assets/Player/Animations/idle.res" id="3_bhhdu"]
-[ext_resource type="Animation" uid="uid://ct7vo0o76v0v8" path="res://Assets/Player/Animations/idle_jump.res" id="4_megsn"]
-[ext_resource type="Animation" uid="uid://upwb7qa7y344" path="res://Assets/Player/Animations/runing.res" id="5_yoq75"]
-[ext_resource type="Animation" uid="uid://dwbc3h7qg4b6b" path="res://Assets/Player/Animations/runing_jump.res" id="6_ksbbd"]
+[ext_resource type="Animation" uid="uid://b5v7gfru1cqt6" path="res://Assets/Animations/falling.res" id="2_52ee3"]
+[ext_resource type="Animation" uid="uid://dg24slp3t6w6b" path="res://Assets/Animations/idle.res" id="3_bhhdu"]
+[ext_resource type="Animation" uid="uid://ct7vo0o76v0v8" path="res://Assets/Animations/idle_jump.res" id="4_megsn"]
+[ext_resource type="Animation" uid="uid://upwb7qa7y344" path="res://Assets/Animations/runing.res" id="5_yoq75"]
+[ext_resource type="Animation" uid="uid://dwbc3h7qg4b6b" path="res://Assets/Animations/runing_jump.res" id="6_ksbbd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mrj3"]
 resource_name = "Material"
@@ -414,47 +414,47 @@ bones/0/name = "spine"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 1.1473162e-09, 0, -1.1473162e-09, 1, 0, 0.6581671, -0.0038433746)
 bones/0/enabled = true
-bones/0/position = Vector3(-0.022719963, 0.6581671, -0.0038433746)
-bones/0/rotation = Quaternion(0.031331837, 0.3113379, -0.03932408, 0.9489683)
+bones/0/position = Vector3(-0.00286212, 0.6581671, -0.0038433746)
+bones/0/rotation = Quaternion(0.0253475, -0.25559878, 0.06398502, 0.9643302)
 bones/0/scale = Vector3(1.0412254, 1.0412256, 1.0412256)
 bones/1/name = "spine.006"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, -2.2946325e-09, 0, 2.2946325e-09, 1, 0, 1.2290759, -1.2574066e-09)
 bones/1/enabled = true
-bones/1/position = Vector3(-0.12918271, 1.311146, -0.1250588)
-bones/1/rotation = Quaternion(0.17882442, -0.21703066, 0.10835732, 0.9535084)
+bones/1/position = Vector3(0.064288594, 1.2617537, -0.08748309)
+bones/1/rotation = Quaternion(0.19608647, 0.22390023, -0.104455315, 0.948951)
 bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "upper_arm.L"
 bones/2/parent = 0
 bones/2/rest = Transform3D(0.016605081, 0.99985975, 0.002219428, -0.9910465, 0.016752746, -0.13246351, -0.13248213, 1.1021319e-08, 0.9911854, 0.18167722, 1.1173358, -1.5138086e-09)
 bones/2/enabled = true
-bones/2/position = Vector3(0.12816195, 1.2705734, -0.027989497)
-bones/2/rotation = Quaternion(0.028488878, 0.0028220885, -0.80736446, 0.5893582)
+bones/2/position = Vector3(0.15219139, 1.2198217, -0.011925421)
+bones/2/rotation = Quaternion(0.07940465, 0.0773258, -0.80753416, 0.5793136)
 bones/2/scale = Vector3(1.0000001, 1, 1)
 bones/3/name = "upper_arm.R"
 bones/3/parent = 0
 bones/3/rest = Transform3D(0.016605081, -0.99985975, -0.002219428, 0.9910465, 0.016752746, -0.13246351, 0.13248213, 1.1021319e-08, 0.9911854, -0.18167722, 1.1173358, -1.5138086e-09)
 bones/3/enabled = true
-bones/3/position = Vector3(-0.12816197, 1.2705734, -0.027989525)
-bones/3/rotation = Quaternion(0.02826595, -0.0031142668, 0.8046773, 0.593031)
+bones/3/position = Vector3(-0.15219142, 1.2198217, -0.011925403)
+bones/3/rotation = Quaternion(0.07928316, -0.07747179, 0.805534, 0.5820888)
 bones/3/scale = Vector3(1.0000001, 1, 1)
 bones/4/name = "thigh.L"
 bones/4/parent = 0
 bones/4/rest = Transform3D(0.9999413, 0.009770354, -0.0046835593, 0.009770246, -0.9999523, -4.5759134e-05, -0.004683783, -3.07773e-09, -0.99998903, 0.23308901, 0.20372653, -2.2132225e-09)
 bones/4/enabled = true
-bones/4/position = Vector3(0.2596926, 0.34788528, 0.0032016798)
-bones/4/rotation = Quaternion(0.87759113, 0.033285804, 0.20895842, 0.4301887)
+bones/4/position = Vector3(0.26255426, 0.28067774, -0.040821727)
+bones/4/rotation = Quaternion(0.9972656, -0.0076625333, 0.05418733, -0.049663942)
 bones/4/scale = Vector3(1, 1, 1)
 bones/5/name = "thigh.R"
 bones/5/parent = 0
 bones/5/rest = Transform3D(0.9999413, -0.009770354, 0.0046835593, -0.009770246, -0.9999523, -4.5759134e-05, 0.004683783, -3.07773e-09, -0.99998903, -0.23308901, 0.20372653, -2.2132225e-09)
 bones/5/enabled = true
-bones/5/position = Vector3(-0.2719915, 0.1936676, -0.03111655)
-bones/5/rotation = Quaternion(0.877641, -0.031258613, 0.4197207, -0.22935535)
+bones/5/position = Vector3(-0.2345131, 0.24239789, 0.007473998)
+bones/5/rotation = Quaternion(0.9512671, 0.052441973, 0.07794178, 0.29371068)
 bones/5/scale = Vector3(1, 1, 1)
 
 [node name="spine_006" type="BoneAttachment3D" parent="RUN_GUY_V1/metarig/Skeleton3D" unique_id=1195686390]
-transform = Transform3D(1.0277201, 0.031894296, 0.16408765, 0.0434493, 0.9359951, -0.45406595, -0.1614129, 0.45502362, 0.92252374, -0.078833394, 2.0348096, 0.019008145)
+transform = Transform3D(1.040434, -0.037390113, -0.015797734, 0.026642427, 0.93479663, -0.45781657, 0.03062293, 0.45706433, 0.9350428, -0.07975886, 1.9743176, -0.028444681)
 bone_name = "spine.006"
 bone_idx = 1
 
@@ -476,7 +476,7 @@ material_override = SubResource("StandardMaterial3D_7214h")
 mesh = SubResource("ArrayMesh_imxm3")
 
 [node name="upper_arm_L" type="BoneAttachment3D" parent="RUN_GUY_V1/metarig/Skeleton3D" unique_id=139853623]
-transform = Transform3D(-0.3774247, 0.7837158, 0.5722681, -0.9639666, -0.37344563, -0.12432886, 0.11166892, -0.5748726, 0.860931, 0.1918421, 1.969522, -0.06018494)
+transform = Transform3D(-0.041326717, 0.9117003, -0.50124365, -0.970163, -0.21496473, -0.311006, -0.37580144, 0.45469022, 0.8580098, -0.033514485, 1.93476, 0.08455715)
 bone_name = "upper_arm.L"
 bone_idx = 2
 
@@ -485,7 +485,7 @@ transform = Transform3D(0.02236604, -1.3348789, -0.17844531, 1.3467507, 0.022564
 mesh = SubResource("ArrayMesh_qxv10")
 
 [node name="upper_arm_R" type="BoneAttachment3D" parent="RUN_GUY_V1/metarig/Skeleton3D" unique_id=2124875897]
-transform = Transform3D(-0.12301764, -0.8097722, 0.6428733, 1.0011706, -0.2549776, -0.12959354, 0.2582146, 0.6028314, 0.80874604, -0.022483299, 1.9842343, 0.09817846)
+transform = Transform3D(-0.52028596, -0.79123867, -0.43289074, 0.9003868, -0.42657113, -0.3024755, 0.052507102, -0.52547956, 0.8973655, -0.30643985, 1.8997556, -0.07270626)
 bone_name = "upper_arm.R"
 bone_idx = 3
 
@@ -494,7 +494,7 @@ transform = Transform3D(0.022366034, 1.334879, 0.17844523, -1.3467504, 0.0225649
 mesh = SubResource("ArrayMesh_aib7m")
 
 [node name="thigh_L" type="BoneAttachment3D" parent="RUN_GUY_V1/metarig/Skeleton3D" unique_id=2057578435]
-transform = Transform3D(0.9917942, 0.3081412, -0.074454635, 0.16495755, -0.7104828, -0.74307024, -0.27070925, 0.6959982, -0.72557104, 0.23048536, 1.0033771, -0.14893663)
+transform = Transform3D(0.839493, 0.18332297, 0.58804315, 0.083881006, -1.0188051, 0.19786452, 0.6102179, -0.11215653, -0.8361851, 0.21352102, 0.98130965, 0.09964041)
 bone_name = "thigh.L"
 bone_idx = 4
 
@@ -503,7 +503,7 @@ transform = Transform3D(1.34686, 0.013159933, -0.0063087745, 0.013160072, -1.346
 mesh = SubResource("ArrayMesh_un5om")
 
 [node name="thigh_R" type="BoneAttachment3D" parent="RUN_GUY_V1/metarig/Skeleton3D" unique_id=552591662]
-transform = Transform3D(0.9582672, -0.23515128, 0.3325333, -0.3565033, -0.8953621, 0.3941858, 0.19692612, -0.4766351, -0.9045383, -0.25022638, 0.8771308, 0.14519888)
+transform = Transform3D(0.800254, -0.12398735, 0.6545008, 0.25311235, -0.889707, -0.4780233, 0.61618024, 0.5264972, -0.6536615, -0.25136653, 0.8805628, -0.114169285)
 bone_name = "thigh.R"
 bone_idx = 5
 
@@ -512,7 +512,7 @@ transform = Transform3D(1.34686, -0.013159947, 0.00630877, -0.013160087, -1.3468
 mesh = SubResource("ArrayMesh_f1rcx")
 
 [node name="spine" type="BoneAttachment3D" parent="RUN_GUY_V1/metarig/Skeleton3D" unique_id=1680865841]
-transform = Transform3D(0.8361505, 0.09802533, 0.6126939, -0.05739758, 1.0359609, -0.087412946, -0.6178254, 0.036421742, 0.8373266, -0.022719963, 0.6581671, -0.0038433746)
+transform = Transform3D(0.8966517, -0.1419846, -0.5099085, 0.11500105, 1.0313618, -0.08495953, 0.5166633, 0.016844664, 0.9038395, -0.00286212, 0.6581671, -0.0038433746)
 bone_name = "spine"
 bone_idx = 0
 

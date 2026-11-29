@@ -1,10 +1,10 @@
 extends WorldEnvironment
 @export var colours : Array[Color] = [
-	Color.RED,
-	Color.BLUE,
-	Color.GREEN,
-	Color.PURPLE,
-	Color.ORANGE
+	Color("#484f59"),
+	Color("#763a33"),
+	Color("#485425"),
+	Color("#255855"),
+	Color("#594e21"),
 ]
 @export var transition_duration : float = 10
 var cur_colour:= 0
