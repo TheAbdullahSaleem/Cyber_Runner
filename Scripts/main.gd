@@ -12,11 +12,15 @@ var killer1 := preload("res://Scenes/killer.tscn")
 @onready var timer_4: Timer = $Timer4
 @onready var player: CharacterBody3D = $Player
 @onready var dead_screen: CanvasLayer = $Dead
-@onready var canvas_layer: CanvasLayer = $CanvasLayer
 @onready var pause_screen: CanvasLayer = $pause_screen
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	for child in get_children():
+		if child.name.to_lower() == "menu" or child.scene_file_path.to_lower().ends_with("menu.tscn"):
+			child.queue_free()
+	Globals.menu = false
+
 	timer.timeout.connect(spawning_crystal)
 	timer_2.timeout.connect(spawning_speedpowerup)
 	timer_3.timeout.connect(spawning_jumppowerup)
@@ -30,6 +34,7 @@ func _ready() -> void:
 	
 	if dead_screen:
 		dead_screen.process_mode = Node.PROCESS_MODE_ALWAYS
+	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	clean_up()

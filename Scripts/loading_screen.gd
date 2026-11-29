@@ -1,6 +1,6 @@
 extends Node
 
-const MAIN_PATH = "res://Scenes/main.tscn"
+const MAIN_PATH = "res://Scenes/menu.tscn"
 @onready var bar: ProgressBar = $ProgressBar
 
 func _ready() -> void:

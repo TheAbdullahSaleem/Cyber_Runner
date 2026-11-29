@@ -1,24 +1,21 @@
-extends CanvasLayer
+extends Node
+
+const GAME_PATH = "res://Scenes/Main.tscn"
+
 @onready var label: Label = $Control/TextureRect/Label
 @onready var label_2: Label = $Control/TextureRect/Label2
+@onready var play_button: TextureButton = $Control/TextureButton
+@onready var animation_player: AnimationPlayer = $"3d_stuff/RUN_GUY_V1/AnimationPlayer"
 
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
 	label.text = str(Globals.crystals)
 	label_2.text = str(Globals.max_distance)
-	if Globals.menu == true:
-		self.show()
-	elif Globals.menu == false:
-		self.hide()
+	animation_player.play("idle")
 
-
+	if not play_button.pressed.is_connected(_on_texture_button_pressed):
+		play_button.pressed.connect(_on_texture_button_pressed)
+		
 func _on_texture_button_pressed() -> void:
-	self.hide()
-	Globals.restart = true
 	Globals.button_sound = true
+	Globals.menu = false
+	get_tree().change_scene_to_file(GAME_PATH)

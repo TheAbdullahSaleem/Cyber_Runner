@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://co0byoahjpgsl" path="res://Scenes/Dead.tscn" id="2_v1gob"]
 [ext_resource type="Script" uid="uid://bbdf7g2tjtweq" path="res://Scripts/world_environment.gd" id="3_50glp"]
 [ext_resource type="PackedScene" uid="uid://cugbu4w0rbbx5" path="res://Scenes/Platform.tscn" id="4_rgh2o"]
-[ext_resource type="PackedScene" uid="uid://bbvbfgsytow76" path="res://Scenes/MENU.tscn" id="6_v1gob"]
+[ext_resource type="PackedScene" uid="uid://80a60ecg8ac6" path="res://Scenes/menu.tscn" id="6_v1gob"]
 [ext_resource type="PackedScene" uid="uid://chirq7ogkybgr" path="res://Scenes/pause_screen.tscn" id="7_jw32o"]
 [ext_resource type="PackedScene" uid="uid://dueng12ojdr17" path="res://Scenes/soundmanager.tscn" id="9_vy5pj"]
 
@@ -14,14 +14,14 @@
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_pbw6q"]
+[sub_resource type="Sky" id="Sky_vy5pj"]
 sky_material = SubResource("ProceduralSkyMaterial_rgh2o")
 
 [sub_resource type="Environment" id="Environment_v1gob"]
 background_mode = 1
 background_color = Color(0.16056186, 0.21070758, 0.25196454, 1)
 background_energy_multiplier = 3.29
-sky = SubResource("Sky_pbw6q")
+sky = SubResource("Sky_vy5pj")
 ambient_light_color = Color(0.23921569, 0.30588236, 0.36078432, 1)
 ambient_light_energy = 0.0
 glow_enabled = true
@@ -67,7 +67,7 @@ shadow_normal_bias = 1.656
 shadow_blur = 1.709
 
 [node name="Player" parent="." unique_id=1728798874 instance=ExtResource("1_r150o")]
-transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0.0024642944, 1.7605493, -2.8518343)
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0.0024642944, 1.7605493, -6.3034344)
 
 [node name="Score" parent="." unique_id=1095941771 instance=ExtResource("2_idj7w")]
 
