@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bbosoa0hvdjve"]
 
+[ext_resource type="Script" uid="uid://m6jaracn6oav" path="res://Scripts/loading_screen.gd" id="1_0t5xw"]
 [ext_resource type="Texture2D" uid="uid://cvahi0dgypt7y" path="res://UI/UI ART/cyber runner.svg" id="1_oobaa"]
 
 [node name="loading screen" type="Control" unique_id=2126483868]
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_0t5xw")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1996229683]
 layout_mode = 0

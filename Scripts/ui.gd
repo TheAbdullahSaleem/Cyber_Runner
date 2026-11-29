@@ -6,11 +6,9 @@ extends CanvasLayer
 @onready var label_5: Label = $Control/Label5
 @onready var pause_screen: CanvasLayer = $"../pause_screen"
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
-
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 @warning_ignore("assert_always_true")
