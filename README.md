@@ -20,7 +20,7 @@ This game make in Godot and use Blender to make all of the 3d assets in it this 
 
 to make all of the assets in blender and Inkscape for svg files, designing the UI and its code and environment in Godot was did by [BinupaX6699](https://github.com/binupax6699)
 
-to make the base code and the core game was make by [TheAbdullahSaleem](https://github.com/TheAbdullahSaleem)
+to make the base code and the core game and adding the 3d modles was done by [TheAbdullahSaleem](https://github.com/TheAbdullahSaleem)
 
 ## How to install:
 There are files for windows, mac and linux in exports folder just download them and then instal it
@@ -32,7 +32,8 @@ Your feedbacks are very valuable for us , comment on itch i read every comment a
 You can use arrow keys or "A" , "D" , "S" , "W" , "Space" for the controls and use "Escape" key to pause the game or use the ui buttons 
 
 ## AI DISCLOSURE
-only for learning no direct usage
+only for learning no direct usage - [TheAbdullahSaleem](https://github.com/TheAbdullahSaleem)
+learning and use in sum code parts that I make - [BinupaX6699](https://github.com/binupax6699)
 
 
 
